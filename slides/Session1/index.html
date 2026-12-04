@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lesson 1: Regression and the ML workflow</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #17191d; color: #fff; }
+    main { height: 100dvh; display: grid; place-items: center; padding: 0 0 3rem; }
+    .slide { display: none; width: min(100vw, calc((100dvh - 3rem) * 16 / 9)); aspect-ratio: 16 / 9; }
+    .slide.active { display: block; }
+    .slide img { width: 100%; height: 100%; object-fit: contain; }
+    nav { position: fixed; bottom: 0; left: 0; right: 0; height: 3rem; display: flex; align-items: center; justify-content: center; gap: 1rem; background: #17191d; }
+    button { background: #353b46; border: 0; border-radius: .3rem; color: white; font: inherit; padding: .35rem .8rem; cursor: pointer; }
+    button:disabled { opacity: .4; cursor: default; }
+    a { color: #b7d8ff; }
+  </style>
+</head>
+<body>
+  <main aria-label="Lesson 1: Regression and the ML workflow">
+<section class="slide" aria-label="Slide 1 of 39"><img src="images/slide-001.png" alt="Lesson 1: Regression and the ML workflow, slide 1" loading="eager"></section>
+<section class="slide" aria-label="Slide 2 of 39"><img src="images/slide-002.png" alt="Lesson 1: Regression and the ML workflow, slide 2" loading="lazy"></section>
+<section class="slide" aria-label="Slide 3 of 39"><img src="images/slide-003.png" alt="Lesson 1: Regression and the ML workflow, slide 3" loading="lazy"></section>
+<section class="slide" aria-label="Slide 4 of 39"><img src="images/slide-004.png" alt="Lesson 1: Regression and the ML workflow, slide 4" loading="lazy"></section>
+<section class="slide" aria-label="Slide 5 of 39"><img src="images/slide-005.png" alt="Lesson 1: Regression and the ML workflow, slide 5" loading="lazy"></section>
+<section class="slide" aria-label="Slide 6 of 39"><img src="images/slide-006.png" alt="Lesson 1: Regression and the ML workflow, slide 6" loading="lazy"></section>
+<section class="slide" aria-label="Slide 7 of 39"><img src="images/slide-007.png" alt="Lesson 1: Regression and the ML workflow, slide 7" loading="lazy"></section>
+<section class="slide" aria-label="Slide 8 of 39"><img src="images/slide-008.png" alt="Lesson 1: Regression and the ML workflow, slide 8" loading="lazy"></section>
+<section class="slide" aria-label="Slide 9 of 39"><img src="images/slide-009.png" alt="Lesson 1: Regression and the ML workflow, slide 9" loading="lazy"></section>
+<section class="slide" aria-label="Slide 10 of 39"><img src="images/slide-010.png" alt="Lesson 1: Regression and the ML workflow, slide 10" loading="lazy"></section>
+<section class="slide" aria-label="Slide 11 of 39"><img src="images/slide-011.png" alt="Lesson 1: Regression and the ML workflow, slide 11" loading="lazy"></section>
+<section class="slide" aria-label="Slide 12 of 39"><img src="images/slide-012.png" alt="Lesson 1: Regression and the ML workflow, slide 12" loading="lazy"></section>
+<section class="slide" aria-label="Slide 13 of 39"><img src="images/slide-013.png" alt="Lesson 1: Regression and the ML workflow, slide 13" loading="lazy"></section>
+<section class="slide" aria-label="Slide 14 of 39"><img src="images/slide-014.png" alt="Lesson 1: Regression and the ML workflow, slide 14" loading="lazy"></section>
+<section class="slide" aria-label="Slide 15 of 39"><img src="images/slide-015.png" alt="Lesson 1: Regression and the ML workflow, slide 15" loading="lazy"></section>
+<section class="slide" aria-label="Slide 16 of 39"><img src="images/slide-016.png" alt="Lesson 1: Regression and the ML workflow, slide 16" loading="lazy"></section>
+<section class="slide" aria-label="Slide 17 of 39"><img src="images/slide-017.png" alt="Lesson 1: Regression and the ML workflow, slide 17" loading="lazy"></section>
+<section class="slide" aria-label="Slide 18 of 39"><img src="images/slide-018.png" alt="Lesson 1: Regression and the ML workflow, slide 18" loading="lazy"></section>
+<section class="slide" aria-label="Slide 19 of 39"><img src="images/slide-019.png" alt="Lesson 1: Regression and the ML workflow, slide 19" loading="lazy"></section>
+<section class="slide" aria-label="Slide 20 of 39"><img src="images/slide-020.png" alt="Lesson 1: Regression and the ML workflow, slide 20" loading="lazy"></section>
+<section class="slide" aria-label="Slide 21 of 39"><img src="images/slide-021.png" alt="Lesson 1: Regression and the ML workflow, slide 21" loading="lazy"></section>
+<section class="slide" aria-label="Slide 22 of 39"><img src="images/slide-022.png" alt="Lesson 1: Regression and the ML workflow, slide 22" loading="lazy"></section>
+<section class="slide" aria-label="Slide 23 of 39"><img src="images/slide-023.png" alt="Lesson 1: Regression and the ML workflow, slide 23" loading="lazy"></section>
+<section class="slide" aria-label="Slide 24 of 39"><img src="images/slide-024.png" alt="Lesson 1: Regression and the ML workflow, slide 24" loading="lazy"></section>
+<section class="slide" aria-label="Slide 25 of 39"><img src="images/slide-025.png" alt="Lesson 1: Regression and the ML workflow, slide 25" loading="lazy"></section>
+<section class="slide" aria-label="Slide 26 of 39"><img src="images/slide-026.png" alt="Lesson 1: Regression and the ML workflow, slide 26" loading="lazy"></section>
+<section class="slide" aria-label="Slide 27 of 39"><img src="images/slide-027.png" alt="Lesson 1: Regression and the ML workflow, slide 27" loading="lazy"></section>
+<section class="slide" aria-label="Slide 28 of 39"><img src="images/slide-028.png" alt="Lesson 1: Regression and the ML workflow, slide 28" loading="lazy"></section>
+<section class="slide" aria-label="Slide 29 of 39"><img src="images/slide-029.png" alt="Lesson 1: Regression and the ML workflow, slide 29" loading="lazy"></section>
+<section class="slide" aria-label="Slide 30 of 39"><img src="images/slide-030.png" alt="Lesson 1: Regression and the ML workflow, slide 30" loading="lazy"></section>
+<section class="slide" aria-label="Slide 31 of 39"><img src="images/slide-031.png" alt="Lesson 1: Regression and the ML workflow, slide 31" loading="lazy"></section>
+<section class="slide" aria-label="Slide 32 of 39"><img src="images/slide-032.png" alt="Lesson 1: Regression and the ML workflow, slide 32" loading="lazy"></section>
+<section class="slide" aria-label="Slide 33 of 39"><img src="images/slide-033.png" alt="Lesson 1: Regression and the ML workflow, slide 33" loading="lazy"></section>
+<section class="slide" aria-label="Slide 34 of 39"><img src="images/slide-034.png" alt="Lesson 1: Regression and the ML workflow, slide 34" loading="lazy"></section>
+<section class="slide" aria-label="Slide 35 of 39"><img src="images/slide-035.png" alt="Lesson 1: Regression and the ML workflow, slide 35" loading="lazy"></section>
+<section class="slide" aria-label="Slide 36 of 39"><img src="images/slide-036.png" alt="Lesson 1: Regression and the ML workflow, slide 36" loading="lazy"></section>
+<section class="slide" aria-label="Slide 37 of 39"><img src="images/slide-037.png" alt="Lesson 1: Regression and the ML workflow, slide 37" loading="lazy"></section>
+<section class="slide" aria-label="Slide 38 of 39"><img src="images/slide-038.png" alt="Lesson 1: Regression and the ML workflow, slide 38" loading="lazy"></section>
+<section class="slide" aria-label="Slide 39 of 39"><img src="images/slide-039.png" alt="Lesson 1: Regression and the ML workflow, slide 39" loading="lazy"></section>
+  </main>
+  <nav aria-label="Slide navigation">
+    <button id="previous" aria-label="Previous slide">←</button>
+    <span id="counter" aria-live="polite"></span>
+    <button id="next" aria-label="Next slide">→</button>
+  </nav>
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    const previous = document.getElementById('previous');
+    const next = document.getElementById('next');
+    const counter = document.getElementById('counter');
+    function show(number) {
+      const index = Math.max(0, Math.min(slides.length - 1, number - 1));
+      slides.forEach((slide, i) => slide.classList.toggle('active', i === index));
+      previous.disabled = index === 0;
+      next.disabled = index === slides.length - 1;
+      counter.textContent = `${index + 1} / ${slides.length}`;
+      if (location.hash !== `#/${index + 1}`) history.replaceState(null, '', `#/${index + 1}`);
+    }
+    function current() { return Number(location.hash.match(/^#\/(\d+)$/)?.[1] || 1); }
+    previous.addEventListener('click', () => show(current() - 1));
+    next.addEventListener('click', () => show(current() + 1));
+    window.addEventListener('hashchange', () => show(current()));
+    document.addEventListener('keydown', event => {
+      if (['ArrowRight', 'PageDown', ' '].includes(event.key)) { event.preventDefault(); show(current() + 1); }
+      if (['ArrowLeft', 'PageUp'].includes(event.key)) { event.preventDefault(); show(current() - 1); }
+    });
+    show(current());
+  </script>
+</body>
+</html>
