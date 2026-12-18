@@ -15,7 +15,6 @@ Webex: **TBD**
 | 5 | Fri, Jan 15 | 2:00–3:15 PM | 3:30–4:45 PM |
 | 6 | Tue, Jan 19 | 2:00–3:15 PM | 3:30–4:45 PM |
 | 7 | Wed, Jan 20 | 2:00–3:15 PM | 3:30–4:45 PM |
-| 8 | Date TBD | Time TBD | Time TBD |
 
 Course materials are added here as each session is released. Open a slide link to view the presentation one slide at a time in your browser.
 
@@ -76,10 +75,6 @@ Continuous keyword detection · Native keyword spotter lab
 Slides and lab: coming soon.
 <!-- SESSION 7 MATERIALS END -->
 
-## Session 8 — Date TBD
+## Beyond the xG24
 
-Transformers and edge language models · Tiny transformer lab
-
-<!-- SESSION 8 MATERIALS START -->
-Slides and lab: coming soon.
-<!-- SESSION 8 MATERIALS END -->
+Session 5 briefly introduces language models and explains why a useful general language model needs a larger computer than the xG24. The seven scheduled sessions end with the native keyword spotter in Session 7. Transformer slides and a laptop lab are available as optional study from the instructor.
