@@ -16,6 +16,8 @@ Webex: **TBD**
 | 6 | Tue, Jan 19 | 2:00–3:15 PM | 3:30–4:45 PM |
 | 7 | Wed, Jan 20 | 2:00–3:15 PM | 3:30–4:45 PM |
 
+Each lesson and lab has a 75-minute class slot. Lab section times are pacing estimates; you can continue during study time if needed.
+
 Course materials are added here as each session is released. Open a slide link to view the presentation one slide at a time in your browser.
 
 ## Session 1 — Tuesday, January 5

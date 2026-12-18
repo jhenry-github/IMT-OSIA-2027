@@ -1,6 +1,6 @@
 # Lab 1: Linear regression from first principles to a tested model
 
-**Duration:** 90 minutes
+**Scheduled lab slot:** 75 minutes. The section estimates total 90 minutes; continue during study time if needed.
 
 **Dataset:** `unconv_MV_v5.csv`
 
